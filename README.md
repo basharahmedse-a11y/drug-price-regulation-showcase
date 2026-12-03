@@ -25,4 +25,4 @@ Prices were decided through a chain of paper documents: company appeals, price s
 .NET 8 · ASP.NET Core · EF Core · SQL Server · React 19 · TypeScript · Ant Design (RTL) · TanStack Query
 
 ---
-Built by **Bashar Ahmed Abdullah** · [BashX](https://bashx-pi.vercel.app) · [Case study](https://bashx-pi.vercel.app/work/drug-price-regulation/)
+Built by **Bashar Ahmed Abdullah** · [BashX](https://bashxse.com) · [Case study](https://bashxse.com/work/drug-price-regulation/)
